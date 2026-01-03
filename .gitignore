@@ -1,0 +1,38 @@
+# secrets / env
+.env
+.env.*
+secrets/
+**/secrets/
+*.json
+**/*gcs_key*.json
+**/*service_account*.json
+**/*credentials*.json
+
+# airflow runtime
+logs/
+**/logs/
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# local data
+data/
+**/data/
+*.parquet
+*.csv
+
+# dbt build artifacts
+target/
+**/target/
+dbt_packages/
+**/dbt_packages/
+logs/dbt.log
+**/logs/dbt.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Notebooks
+*.ipynb 
